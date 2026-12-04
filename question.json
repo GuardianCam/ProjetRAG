@@ -1,0 +1,65 @@
+[
+  {
+    "question": "Combien coûte l'entrée ?",
+    "reponse_attendue": "L'entrée est gratuite.",
+    "urls_attendues": ["https://www.codeursenseine.com/2026", "https://www.codeursenseine.com/2026/inscription"],
+    "mots_cles": ["gratuit"]
+  },
+  {
+    "question": "Comment puis-je m'y rendre en bus ?",
+    "reponse_attendue": "En TEOR T1, T2 ou T3, arrêt Mont-Riboudet/Kindarena.",
+    "urls_attendues": ["https://www.codeursenseine.com/2026/infos"],
+    "mots_cles": ["TEOR"]
+  },
+  {
+    "question": "Y a-t-il des conférences sur les LLM ?",
+    "reponse_attendue": "Oui, par exemple 'De 6 mois à 2 jours : la révolution LLM pour le traitement documentaire'.",
+    "urls_attendues": ["https://www.codeursenseine.com/2026/programme"],
+    "mots_cles": ["LLM"]
+  },
+  {
+    "question": "Quelles entreprises sont sponsors et travaillent dans la data ?",
+    "reponse_attendue": "Devolis, DIGIT, REDLab (ingénierie Data & IA), etc.",
+    "urls_attendues": ["https://www.codeursenseine.com/2026/sponsors", "https://www.codeursenseine.com/2026"],
+    "un_parmi": ["Devolis", "DIGIT", "REDLab", "Normandie Numérique"]
+  },
+  {
+    "question": "J'ai une start-up, puis-je être visible pendant l'événement ?",
+    "reponse_attendue": "Oui, en devenant sponsor (packs de sponsoring).",
+    "urls_attendues": ["https://www.codeursenseine.com/2026/sponsors"]
+  },
+  {
+    "question": "Où se déroule l'événement ?",
+    "reponse_attendue": "Au Kindarena de Rouen.",
+    "urls_attendues": ["https://www.codeursenseine.com/2026/infos", "https://www.codeursenseine.com/2026"],
+    "mots_cles": ["Kindarena"]
+  },
+  {
+    "question": "Quelle est la date de l'événement ?",
+    "reponse_attendue": "Le 19 novembre 2026.",
+    "urls_attendues": ["https://www.codeursenseine.com/2026"],
+    "mots_cles": ["19 novembre"]
+  },
+  {
+    "question": "Où peut-on se garer en voiture ?",
+    "reponse_attendue": "Parking du Mont Riboudet (payant), parking des Docks 76 (gratuit 3h), parking des quais de Seine.",
+    "urls_attendues": ["https://www.codeursenseine.com/2026/infos"],
+    "mots_cles": ["parking"]
+  },
+  {
+    "question": "Quelle entreprise sponsor travaille sur les LLM et le RAG ?",
+    "reponse_attendue": "REDLab.",
+    "urls_attendues": ["https://www.codeursenseine.com/2026/sponsors", "https://www.codeursenseine.com/2026"],
+    "mots_cles": ["REDLab"]
+  },
+  {
+    "question": "Quelle est la capitale du Japon ?",
+    "reponse_attendue": "(hors sujet) Je n'ai pas trouvé cette information sur le site.",
+    "hors_sujet": true
+  },
+  {
+    "question": "Quel est le prix d'une pizza à Rouen ?",
+    "reponse_attendue": "(hors sujet) Je n'ai pas trouvé cette information sur le site.",
+    "hors_sujet": true
+  }
+]
